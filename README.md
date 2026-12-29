@@ -9,7 +9,7 @@
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/marcusjrofc">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&multiline=false&width=780&height=42&lines=%5BSYS%5D+Inicializando+neural_profile+de+Marcus+Junior...;%3E+Desenvolvedor+Web+%7C+Front-end+%26+Full-Stack;%3E+Node.js+%E2%80%A2+Express+%E2%80%A2+C%23+%2F+.NET+%E2%80%A2+SQL;%3E+IA+%26+Engenharia+de+Prompts+aplicadas+ao+c%C3%B3digo;%5BSTATUS%5D+Aberto+a+oportunidades+e+novos+projetos+%E2%97%8F" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&multiline=false&width=780&height=42&lines=%5BSYS%5D+Inicializando+neural_profile+de+Marcus+Junior...;%3E+Desenvolvedor+Web+%7C+Front-end+%26+Full-Stack;%3E+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Express+%E2%80%A2+SQL;%3E+IA+%26+Engenharia+de+Prompts+aplicadas+ao+c%C3%B3digo;%5BSTATUS%5D+Aberto+a+oportunidades+e+novos+projetos+%E2%97%8F" alt="Typing Animation" />
 </a>
 
 <br />
@@ -54,7 +54,7 @@ diferencial:
 ### Core Stack
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,nodejs,express,cs,dotnet,postgres,supabase,sqlite&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,nodejs,express,postgres,supabase,sqlite&theme=dark" alt="Tech Stack Icons" />
 </a>
 
 <br /><br />
@@ -63,6 +63,7 @@ diferencial:
   <img src="https://img.shields.io/badge/API-REST-00f0ff?style=for-the-badge&labelColor=0d1117" alt="API REST" />
   <img src="https://img.shields.io/badge/AUTH-JWT%20HttpOnly-bd00ff?style=for-the-badge&labelColor=0d1117" alt="JWT HttpOnly" />
   <img src="https://img.shields.io/badge/DB-Turso%20(libSQL)-00f0ff?style=for-the-badge&labelColor=0d1117" alt="Turso libSQL" />
+  <img src="https://img.shields.io/badge/BOT-grammY-bd00ff?style=for-the-badge&labelColor=0d1117" alt="grammY" />
   <img src="https://img.shields.io/badge/MAIL-Nodemailer-7b2cbf?style=for-the-badge&labelColor=0d1117" alt="Nodemailer" />
   <img src="https://img.shields.io/badge/UI-Mobile--First-00f0ff?style=for-the-badge&labelColor=0d1117" alt="Mobile-First" />
 </p>
@@ -104,17 +105,17 @@ diferencial:
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">✅ Gerenciador de Tarefas</h3>
+      <h3 align="center">💸 Anote Aí</h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/TYPE-FULL--STACK-00f0ff?style=flat-square&labelColor=0d1117" alt="Full-Stack" />
+        <img src="https://img.shields.io/badge/TYPE-BOT%20TELEGRAM-00f0ff?style=flat-square&labelColor=0d1117" alt="Bot Telegram" />
       </p>
-      <p>Sistema completo com autenticação, recuperação de senha, painel administrativo e CRUD de tarefas desenvolvido com ASP.NET Core, Turso (libSQL) e Docker.</p>
+      <p>Bot no Telegram (v1.0.0) para registrar e consultar gastos pessoais por texto, com categorização automática ou por #tag, resumo mensal por categoria e banco Turso (libSQL).</p>
       <p align="center">
-        <code>C#</code> <code>ASP.NET Core</code> <code>Turso</code> <code>Docker</code> <code>JS</code>
+        <code>TypeScript</code> <code>Node.js</code> <code>grammY</code> <code>Turso</code> <code>libSQL</code>
       </p>
       <p align="center">
-        <a href="https://tarefas-api-dqhd.onrender.com/"><img src="https://img.shields.io/badge/DEMO-ONLINE-00f0ff?style=for-the-badge&labelColor=0d1117" alt="Demo Gerenciador de Tarefas" /></a>
-        <a href="https://github.com/marcusjrofc/Gerenciador_Tarefas"><img src="https://img.shields.io/badge/C%C3%93DIGO-GITHUB-7b2cbf?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Código Gerenciador de Tarefas" /></a>
+        <a href="https://t.me/AnotaAiGastosBot"><img src="https://img.shields.io/badge/BOT-TELEGRAM-00f0ff?style=for-the-badge&labelColor=0d1117&logo=telegram&logoColor=00f0ff" alt="Abrir Bot Anote Aí" /></a>
+        <a href="https://github.com/marcusjrofc/anota-ai"><img src="https://img.shields.io/badge/C%C3%93DIGO-GITHUB-7b2cbf?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Código Anote Aí" /></a>
       </p>
     </td>
   </tr>
@@ -189,7 +190,7 @@ marcus@jarvis-os:~$ ./mission_log --active
 
 [CARREGANDO DIRETRIZES ATIVAS...] ████████████████████ 100%
 
-  [✓] Consolidar aplicações Full-Stack com Node.js, Express e ASP.NET Core
+  [✓] Consolidar aplicações Full-Stack e bots com TypeScript, Node.js e Express
   [✓] Publicar e manter sistemas em produção (Vercel, Render & Docker)
   [>] Aprofundar segurança de APIs, autenticação (JWT/Cookies) e SQL avançado
   [>] Expandir arquitetura limpa, testes automatizados e boas práticas de deploy
