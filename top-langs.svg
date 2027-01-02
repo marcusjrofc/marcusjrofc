@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-label="Top Languages">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="24" y="54" width="447" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="493" height="193" rx="10" fill="#0d1117" stroke="#00f0ff" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="24" y="34" fill="#00f0ff" font-family="'JetBrains Mono','Fira Code',monospace" font-size="15" font-weight="700" letter-spacing="1">LINGUAGENS MAIS USADAS</text>
+  <g clip-path="url(#barClip)"><rect x="24.00" y="54" width="181.21" height="10" fill="#f1e05a"/><rect x="205.21" y="54" width="102.00" height="10" fill="#e34c26"/><rect x="307.22" y="54" width="82.53" height="10" fill="#663399"/><rect x="389.75" y="54" width="50.23" height="10" fill="#3178c6"/><rect x="439.98" y="54" width="20.99" height="10" fill="#7355dd"/><rect x="460.97" y="54" width="10.03" height="10" fill="#3572A5"/></g>
+  
+  <circle cx="30" cy="92" r="5" fill="#f1e05a"/>
+  <text x="43" y="96" fill="#e6edf3" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="600">JavaScript</text>
+  <text x="43" y="111" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',monospace" font-size="10">40.5%</text>
+  <circle cx="264" cy="92" r="5" fill="#e34c26"/>
+  <text x="277" y="96" fill="#e6edf3" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="600">HTML</text>
+  <text x="277" y="111" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',monospace" font-size="10">22.8%</text>
+  <circle cx="30" cy="124" r="5" fill="#663399"/>
+  <text x="43" y="128" fill="#e6edf3" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="600">CSS</text>
+  <text x="43" y="143" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',monospace" font-size="10">18.5%</text>
+  <circle cx="264" cy="124" r="5" fill="#3178c6"/>
+  <text x="277" y="128" fill="#e6edf3" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="600">TypeScript</text>
+  <text x="277" y="143" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',monospace" font-size="10">11.2%</text>
+  <circle cx="30" cy="156" r="5" fill="#7355dd"/>
+  <text x="43" y="160" fill="#e6edf3" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="600">C#</text>
+  <text x="43" y="175" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',monospace" font-size="10">4.7%</text>
+  <circle cx="264" cy="156" r="5" fill="#3572A5"/>
+  <text x="277" y="160" fill="#e6edf3" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" font-weight="600">Python</text>
+  <text x="277" y="175" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',monospace" font-size="10">2.2%</text>
+</svg>
